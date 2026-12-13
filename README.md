@@ -160,3 +160,11 @@ Python · LangChain · ChromaDB · Sentence Transformers · Ollama · Gradio -->
 <!-- ## License
 
 MIT -->
+
+---
+
+## Author
+
+**Shima Sargordi**, AI / ML Engineer, Montreal
+
+[Website](https://shsargordi.github.io) | [LinkedIn](https://www.linkedin.com/in/shima-sargordi-6486597a) | [GitHub](https://github.com/shsargordi)
